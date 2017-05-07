@@ -11,10 +11,10 @@
 **Q:** Какой Linux ставить?  
   
 **A:** Попробуй вот эти:  
-1. Linux Mint.  
-2. Ubuntu.  
-3. Manjaro.  
-4. OpenSUSE.
+1. [Linux Mint](https://www.linuxmint.com/).  
+2. [Ubuntu](https://www.ubuntu.com/).  
+3. [Manjaro](https://manjaro.org/).  
+4. [OpenSUSE](https://ru.opensuse.org).  
     
 В список не вошли следущие дистрибутивы:  
   
