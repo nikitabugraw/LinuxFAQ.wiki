@@ -34,5 +34,5 @@
 
 ***
 
-**Q:** Я даун/решите за меня.  
-**A:** Windows + Linux mint в дуалбуте.  
+**Q:** Я даун, решите за меня.  
+**A:** Windows + Linux mint в dualboot.  
